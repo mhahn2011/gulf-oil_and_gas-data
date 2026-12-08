@@ -1,0 +1,21 @@
+[
+ {
+  "name": "atlantis",
+  "title": "Atlantis (Green Canyon 743) offsets",
+  "fields": [
+   "GC743"
+  ],
+  "n_wellbores": 81,
+  "generated": "2026-12-01"
+ },
+ {
+  "name": "whodat",
+  "title": "Who Dat (Mississippi Canyon 503) wells",
+  "fields": [
+   "MC503",
+   "MC546"
+  ],
+  "n_wellbores": 38,
+  "generated": "2026-12-01"
+ }
+]

@@ -1,0 +1,46 @@
+{
+ "generated_at": "2026-12-08T21:19:51Z",
+ "lists": [
+  {
+   "name": "jurassic_or_deep_lon-90_-87_lat28_31",
+   "title": "Wells reaching the Jurassic or deeper than 20,000 ft MD (lon -90 to -87, lat 28 to 31)",
+   "file": "lists/jurassic_or_deep_lon-90_-87_lat28_31.csv",
+   "page": "toby",
+   "page_title": "Toby",
+   "map": "lists/jurassic_or_deep_lon-90_-87_lat28_31.map.json",
+   "rows": 725,
+   "jurassic": 101,
+   "by_source": {
+    "BOEM/BSEE (federal OCS)": 686,
+    "LDENR SONRIS (Louisiana)": 39
+   },
+   "requested": "2026-12-08",
+   "notes": "Federal OCS wellbores (BSEE borehole master). A row is listed when Jurassic is indicated (paleo-report pick or end-of-operations formation top) OR the total measured depth exceeds 20,000 ft. Measured depth is from the rig floor (RKB). The oldest BOEM chronozone is the oldest age the paleo picks map to on BOEM's 2018 biostratigraphic chart (OCS Report 2021-082). Louisiana state wells (onshore and state waters, LDENR SONRIS) are added with source \"LDENR SONRIS (Louisiana)\": Jurassic is indicated when a Jurassic unit (Smackover, Haynesville, Cotton Valley, Norphlet, Bossier, ...) is named in the well's formations, sands or reservoirs text; they have no BOEM chronozone. Mississippi, Alabama and Florida state wells are not included.",
+   "columns": [
+    "api12",
+    "jurassic_indicated",
+    "measured_depth_ft",
+    "oldest_boem_chronozone",
+    "oldest_chronozone_name",
+    "oldest_chronozone_pick_md_ft",
+    "jurassic_top_md_ft",
+    "jurassic_evidence",
+    "tvd_ft",
+    "water_depth_ft",
+    "api10",
+    "well_name",
+    "operator",
+    "bottom_area_block",
+    "surface_latitude",
+    "surface_longitude",
+    "bottom_latitude",
+    "bottom_longitude",
+    "spud_date",
+    "td_date",
+    "borehole_status",
+    "source",
+    "state_serial_num"
+   ]
+  }
+ ]
+}
